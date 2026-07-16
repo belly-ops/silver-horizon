@@ -1,4 +1,4 @@
 # silver-horizon
 
-Development progress: step 3 of 6.
+Development progress: step 4 of 6.
 Language: java.
